@@ -109,7 +109,7 @@ Cursor, Claude Code, Codex, agent skills, MCP servers, and developer productivit
 Local-first CLI for exposing a bounded Claude Code, Codex, or automation capability to teammates and other agents over a trusted LAN while its execution context remains on the publisher's machine.
 
 - **Best for:** Cross-machine agent collaboration without centralizing prompts, credentials, dependencies, or working directories
-- **Install:** `pipx install "git+https://github.com/ShakespeareLabs/open-agent-relay.git@main"`
+- **Install:** `pipx install open-agent-relay`
 
 ---
 
