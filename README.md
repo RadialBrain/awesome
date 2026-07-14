@@ -104,7 +104,12 @@ n8n, Dify, Cloudflare Workers, MCP integrations, and composable workflow pattern
 
 Cursor, Claude Code, Codex, agent skills, MCP servers, and developer productivity tooling for AI-assisted engineering.
 
-*Section in progress — PRs welcome.*
+#### [Open Agent Relay](https://github.com/ShakespeareLabs/open-agent-relay)
+
+Local-first CLI for exposing a bounded Claude Code, Codex, or automation capability to teammates and other agents over a trusted LAN while its execution context remains on the publisher's machine.
+
+- **Best for:** Cross-machine agent collaboration without centralizing prompts, credentials, dependencies, or working directories
+- **Install:** `pipx install open-agent-relay`
 
 ---
 
